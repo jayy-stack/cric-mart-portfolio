@@ -41,3 +41,14 @@ This is a demonstration project. No real customer payments are processed.
 ## Source Code
 
 [View the GitHub Repository](https://github.com/jayy-stack/cric-mart-portfolio)
+
+## Website Screenshots
+
+### Homepage
+![Cric-Mart Homepage](screenshots/Homepage.png)
+
+### Products
+![Cric-Mart Products](screenshots/products.png)
+
+### Shopping Cart
+![Cric-Mart Cart](screenshots/Cart.png)
