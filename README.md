@@ -45,14 +45,13 @@ This is a demonstration project. No real customer payments are processed.
 ## Website Screenshots
 
 ### Homepage
-![Cric-Mart Homepage](screenshots/Homepage.png)
+![Homepage](screenshots/Homepage.png)
 
 ### Products
-![Cric-Mart Products](screenshots/products.png)
+![Products](screenshots/products.png)
 
 ### Shopping Cart
-![Cric-Mart Cart](screenshots/Cart.png)
-
+![Cart](screenshots/Cart.png)
 ## Installation and Setup
 
 1. Clone this repository:
@@ -79,25 +78,14 @@ This is a demonstration project. No real customer payments are processed.
 
 ```text
 cric-mart-portfolio/
-│
 ├── assets/
 │   ├── products/
-│   │   ├── batting-gloves.webp
-│   │   ├── batting-pads.webp
-│   │   ├── cricket-bat.webp
-│   │   ├── cricket-helmet.webp
-│   │   ├── kit-bag.webp
-│   │   └── leather-ball.webp
-│   │
 │   └── style.css
-│
 ├── screenshots/
 │   ├── Homepage.png
 │   ├── products.png
 │   └── Cart.png
-│
 ├── database.sql
 ├── index.php
 ├── README.md
 └── .gitignore
-```
