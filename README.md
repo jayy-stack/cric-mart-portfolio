@@ -74,3 +74,31 @@ This is a demonstration project. No real customer payments are processed.
 7. Start the PHP application using your local server.
 
 **Note:** Configuration files containing database credentials and API keys are not included in this public repository. Create them locally before running the application.
+
+
+## Project Structure
+
+```text
+cric-mart-portfolio/
+│
+├── assets/
+│   ├── products/
+│   │   ├── batting-gloves.webp
+│   │   ├── batting-pads.webp
+│   │   ├── cricket-bat.webp
+│   │   ├── cricket-helmet.webp
+│   │   ├── kit-bag.webp
+│   │   └── leather-ball.webp
+│   │
+│   └── style.css
+│
+├── screenshots/
+│   ├── Homepage.png
+│   ├── products.png
+│   └── Cart.png
+│
+├── database.sql
+├── index.php
+├── README.md
+└── .gitignore
+```
