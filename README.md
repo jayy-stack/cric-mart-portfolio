@@ -52,3 +52,25 @@ This is a demonstration project. No real customer payments are processed.
 
 ### Shopping Cart
 ![Cric-Mart Cart](screenshots/Cart.png)
+
+
+## Installation and Setup
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/jayy-stack/cric-mart-portfolio.git
+   ```
+
+2. Set up a PHP and MySQL environment.
+
+3. Create a MySQL database.
+
+4. Import `database.sql` into your database.
+
+5. Configure your local database connection in `config.php`.
+
+6. Configure Razorpay credentials in `razorpay.local.php` if testing payment functionality.
+
+7. Start the PHP application using your local server.
+
+**Note:** Configuration files containing database credentials and API keys are not included in this public repository. Create them locally before running the application.
