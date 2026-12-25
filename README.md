@@ -53,7 +53,6 @@ This is a demonstration project. No real customer payments are processed.
 ### Shopping Cart
 ![Cric-Mart Cart](screenshots/Cart.png)
 
-
 ## Installation and Setup
 
 1. Clone this repository:
