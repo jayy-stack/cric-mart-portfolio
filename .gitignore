@@ -1,0 +1,7 @@
+/config.php
+/razorpay.local.php
+/.env
+*.log
+*.bak
+*.zip
+Databases.sql
